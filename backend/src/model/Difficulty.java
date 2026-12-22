@@ -1,3 +1,5 @@
+package model;
+
 public enum Difficulty {
     EASY(1),
     MEDIUM(2),

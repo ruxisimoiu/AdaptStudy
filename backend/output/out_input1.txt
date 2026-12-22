@@ -1,4 +1,4 @@
-User nou creat: ruxi
+model.User nou creat: ruxi
 Plan creat: Sesiune_Iarna pentru ruxi
 Materie adaugata: Retele in Sesiune_Iarna
 Materie adaugata: Spaniola in Sesiune_Iarna

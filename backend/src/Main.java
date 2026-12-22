@@ -8,6 +8,13 @@ import java.util.HashMap;
 import java.util.Map;
 import java.io.File;
 
+import model.Chapter;
+import model.Difficulty;
+import model.StudyPlan;
+import model.Subject;
+import model.User;
+import service.StudyPlanService;
+
 public class Main {
     private static final Map<String, User> users = new HashMap<>();
     private static long nextId = 1;
@@ -179,7 +186,7 @@ public class Main {
         } else {
             User newUser = new User(nextId++, username, username + "@example.com", password);
             users.put(username, newUser);
-            writeLine(writer, "User nou creat: " + username);
+            writeLine(writer, "model.User nou creat: " + username);
             return newUser;
         }
     }

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdaptStudy - Login</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-page">
+
+<div class="card">
+    <h1>AdaptStudy</h1>
+    <p class="subtitle" id="formSubtitle">Smart study planner</p>
+
+    <div class="input-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="e.g., ruxi">
+    </div>
+
+    <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password">
+    </div>
+
+    <!-- Fields visible only during registration -->
+    <div id="registerFields" class="register-fields">
+        <div class="input-group">
+            <label for="displayName">Name</label>
+            <input type="text" id="displayName" placeholder="e.g., Ruxandra">
+        </div>
+
+        <div class="input-group">
+            <label for="gender">Gender</label>
+            <select id="gender">
+                <option value="f">Female</option>
+                <option value="m">Male</option>
+                <option value="other">Other / Neutral</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="status" id="status"></div>
+
+    <div class="buttons">
+        <button class="btn-primary" id="submitBtn">Login</button>
+        <button class="btn-secondary" id="toggleModeBtn">Create account</button>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
