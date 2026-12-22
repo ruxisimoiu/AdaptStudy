@@ -1,0 +1,14 @@
+ruxi parola123 CREATE_PLAN Sesiune_Iarna 7 60
+ruxi parola123 ADD_SUBJECT Sesiune_Iarna Retele
+ruxi parola123 ADD_SUBJECT Sesiune_Iarna Spaniola
+ruxi parola123 ADD_CHAPTER Sesiune_Iarna Retele Modelul_OSI MEDIUM
+ruxi parola123 ADD_CHAPTER Sesiune_Iarna Retele Protocolul_TCP HARD
+ruxi parola123 ADD_CHAPTER Sesiune_Iarna Spaniola Verbe_Regulate EASY
+ruxi parola123 SHOW_PLAN Sesiune_Iarna 1
+
+ruxi parola123 UPDATE_PROGRESS Sesiune_Iarna Retele Modelul_OSI 50
+ruxi parola123 UPDATE_PROGRESS Sesiune_Iarna Spaniola Verbe_Regulate 100
+ruxi parola123 SHOW_PLAN Sesiune_Iarna 2
+
+# Parola gresita
+ruxi altaParola SHOW_PLAN Sesiune_Iarna 2

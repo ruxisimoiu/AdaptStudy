@@ -1,0 +1,17 @@
+User nou creat: ruxi
+Plan creat: Sesiune_Iarna pentru ruxi
+Materie adaugata: Retele in Sesiune_Iarna
+Materie adaugata: Spaniola in Sesiune_Iarna
+Capitol adaugat: Modelul_OSI (MEDIUM) la Retele
+Capitol adaugat: Protocolul_TCP (HARD) la Retele
+Capitol adaugat: Verbe_Regulate (EASY) la Spaniola
+=== Plan: Sesiune_Iarna | Ziua 1/7 (zile ramase: 7) | Buget azi: 60 min ===
+  - [Retele] Modelul_OSI (MEDIUM, progres: 0%) -> 20 min azi
+  - [Retele] Protocolul_TCP (HARD, progres: 0%) -> 30 min azi
+  - [Spaniola] Verbe_Regulate (EASY, progres: 0%) -> 10 min azi
+Progres actualizat: Modelul_OSI -> 50%
+Progres actualizat: Verbe_Regulate -> 100%
+=== Plan: Sesiune_Iarna | Ziua 2/7 (zile ramase: 6) | Buget azi: 60 min ===
+  - [Retele] Modelul_OSI (MEDIUM, progres: 50%) -> 15 min azi
+  - [Retele] Protocolul_TCP (HARD, progres: 0%) -> 45 min azi
+EROARE: Parola gresita pentru userul ruxi
